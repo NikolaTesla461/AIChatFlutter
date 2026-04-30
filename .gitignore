@@ -1,0 +1,36 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+*.iml
+.idea/
+.vscode/
+*.lock
+*.log
+
+# Android
+android/app/build/
+android/.gradle/
+android/local.properties
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+
+# Web
+web/
+
+# Windows
+windows/flutter/
+
+# macOS
+macos/Flutter/
+macos/Pods/
+
+# Linux
+linux/flutter/
+
+# Misc
+.DS_Store
+*.swp
+*.swo
